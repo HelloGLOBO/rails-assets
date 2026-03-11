@@ -1,0 +1,32 @@
+{
+  "name": "rails-assets-jquery-fullscreen-plugin",
+  "downloads": null,
+  "version": "0.6.0",
+  "version_downloads": null,
+  "platform": "ruby",
+  "authors": "rails-assets.org",
+  "info": "jQuery plugin for showing any DOM element on a page in fullscreen mode",
+  
+  "licenses": "MIT",
+  
+  "metadata": {
+
+  },
+  "sha": null,
+  "project_uri": "https://github.com/private-face/jquery.fullscreen",
+  "gem_uri": null,
+  "homepage_uri": "https://github.com/private-face/jquery.fullscreen",
+  "wiki_uri": null,
+  "documentation_uri": null,
+  "mailing_list_uri": null,
+  "source_code_uri": "https://github.com/private-face/jquery.fullscreen",
+  "bug_tracker_uri": null,
+  "dependencies": {
+    "development": [
+    
+    ],
+    "runtime": [
+
+    ]
+  }
+}

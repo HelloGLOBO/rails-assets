@@ -1,0 +1,39 @@
+{
+  "name": "rails-assets-justgage-official",
+  "downloads": null,
+  "version": "1.5.1",
+  "version_downloads": null,
+  "platform": "ruby",
+  "authors": "rails-assets.org",
+  "info": "JustGage is a handy JavaScript plugin for generating and animating nice & clean gauges. It is based on Rapha\u{eb}l library for vector drawing, so it\u{2019}s completely resolution independent and self-adjusting.",
+  
+  "licenses": "MIT",
+  
+  "metadata": {
+
+  },
+  "sha": null,
+  "project_uri": "https://github.com/toorshia/justgage",
+  "gem_uri": null,
+  "homepage_uri": "https://github.com/toorshia/justgage",
+  "wiki_uri": null,
+  "documentation_uri": null,
+  "mailing_list_uri": null,
+  "source_code_uri": "https://github.com/toorshia/justgage",
+  "bug_tracker_uri": null,
+  "dependencies": {
+    "development": [
+    
+    
+    {
+      "name": "rails-assets-raphael",
+      "requirements": "~> 2.1.4"
+    },
+    
+    
+    ],
+    "runtime": [
+
+    ]
+  }
+}
